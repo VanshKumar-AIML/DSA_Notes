@@ -77,7 +77,7 @@ int booleanEvaluation(string s) {
     }
 
     for(int i=n-1; i>=0; i-=2) {
-        for(int j=0; j<n; j+=2) {
+        for(int j=i+2; j<n; j+=2) {
             for(int ist=0; ist<2; ist++) {
                 long long w = 0;
 
