@@ -52,11 +52,11 @@ int burstBaloon(vector<int> v) {
     v.insert(v.begin(),1);
 
     for(int i=n; i>=1; i--) {
-        for(int j=0; j<=n; j++) {
+        for(int j=1; j<=n; j++) {
             if(i>j)
                 continue;
             int m = -1e9;
-            for(int idx=i; idx<j; idx++) {
+            for(int idx=i; idx<=j; idx++) {
                 int c = v[i-1]*v[idx]*v[j+1] + dp[i][idx-1]+dp[idx+1][j];
                 m = max(m,c);
             }
